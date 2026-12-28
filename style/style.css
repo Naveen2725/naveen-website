@@ -1,0 +1,286 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #10182a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.menu-btn {
+    display: none;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HOME */
+
+.home {
+    min-height: 90vh;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home-content h3 {
+    font-size: 25px;
+    color: #a78bfa;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.home-content h2 {
+    font-size: 22px;
+    color: #62d8e8;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #c1c8d8;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* PHOTO */
+
+.home-image {
+    width: 320px;
+    height: 320px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    padding: 8px;
+    background: linear-gradient(135deg, #a78bfa, #62d8e8);
+    box-shadow: 0 0 35px #8b5cf655;
+}
+
+.home-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #080d1b;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    margin: 10px 8px 10px 0;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #8b5cf6;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #a78bfa;
+    transform: translateY(-3px);
+}
+
+.btn2 {
+    background: transparent;
+    border: 1px solid #62d8e8;
+}
+
+.home-info {
+    margin-top: 25px;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.heading {
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.heading span {
+    color: #a78bfa;
+}
+
+.about-box {
+    background: #121d32;
+    border: 1px solid #263550;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 850px;
+    margin: auto;
+    color: #c1c8d8;
+    line-height: 1.9;
+}
+
+/* CARDS */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: #121d32;
+    border: 1px solid #293753;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 350px;
+    transition: 0.3s;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 30px #8b5cf622;
+}
+
+.card h3 {
+    color: #62d8e8;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #c1c8d8;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+/* CONTACT */
+
+.contact .card {
+    margin: auto;
+    max-width: 550px;
+}
+
+footer {
+    background: #10182a;
+    padding: 25px;
+    text-align: center;
+    color: #aab5c9;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #10182a;
+        padding: 20px;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 6%;
+    }
+
+    .home-image {
+        width: 230px;
+        height: 230px;
+    }
+
+    .home-content h1 {
+        font-size: 35px;
+    }
+
+    .home-content h2 {
+        font-size: 18px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .heading {
+        font-size: 28px;
+    }
+}
